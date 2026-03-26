@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+
+<entertainment xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com entertainment.xsd">
+
+    <movie_id> WWY9201 </movie_id>
+    <title> Weathering With You </title>
+    <release_date> 
+        <year> 2019 </year>
+        <month> July </month>
+        <date> 19 </date>
+    </release_date>
+    <genre> Romance, Fantasy, Drama </genre>
+    <language> Japanese </language>
+</entertainment>

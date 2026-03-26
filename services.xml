@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+
+<services xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com services.xsd"
+  >
+
+    <name> 
+        <lastName> Pingol </lastName>
+        <firstName> Alexandria </firstName>
+        <middleName> F </middleName>
+    </name>
+    <age> 25 </age>
+    <nationality> Filipino </nationality>
+    <partylist> Makabayan Partylist </partylist>
+    <number> 19 </number>
+
+</services>

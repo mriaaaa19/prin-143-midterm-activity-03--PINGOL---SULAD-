@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<bank xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com bank.xsd"
+  >
+
+    <transaction_date>2026-02-19</transaction_date>
+    <transaction_ref>ASDF123456</transaction_ref>
+    <account_name>Smiley D Makahalata</account_name>
+    <transaction_type>Deposit</transaction_type>
+    <amount>10000</amount>
+</bank>
+    

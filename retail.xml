@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+
+<retail xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com retail.xsd"
+  >
+
+    <price>67</price>
+    <name> Chips Ahoy </name>
+    <type> Cookies/Bread </type>
+    <dop>
+        <year> 2026 </year>
+        <month> February </month>
+        <date> 19 </date>   
+    </dop>
+    <exp>
+        <year> 2026 </year>
+        <month> March </month>
+        <date> 19 </date>   
+    </exp>
+</retail>

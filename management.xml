@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+
+<management xmlns="https://www.example.com"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://www.example.com management.xsd"
+>
+
+    <name>
+      <lastName> Pingol </lastName>
+      <firstName> Alexandria </firstName>
+      <middleName> F </middleName>
+    </name>
+    <age> 20 </age>
+    <DOB>
+      <year> 2003 </year>
+      <month> February </month>
+      <date> 19 </date> 
+    </DOB>
+    <course> BSIT </course>
+    <year_section> 2A </year_section>
+</management>
